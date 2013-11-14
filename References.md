@@ -11,3 +11,4 @@
  * [Accounting Patterns - Martin Fowler](http://www.martinfowler.com/apsupp/accounting.pdf)
  * [Accounting Engine API](http://npoacct.sfconservancy.org/UseCases/StorageAPI/)
  * [Introduction to SODA](http://ledgersmbdev.blogspot.com/2011/10/introduction-to-soda.html)
+ * [Resource Description Framework] (https://en.wikipedia.org/wiki/Resource_Description_Framework)
