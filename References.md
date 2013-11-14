@@ -4,6 +4,7 @@
  * [The Accounting Game: Basic Accounting Fresh from the Lemonade Stand](http://books.google.com/books?id=lBE3GSCZJmcC)
  * [Accounting Made Simple: Accounting Explained in 100 Pages Or Less](http://books.google.com/books?id=Pylw29TEPaUC)
  * [NPO Accounting with Ledger-CLI](https://gitorious.org/ledger/npo-ledger-cli/source/78e68f0bd97a6b565f0384f1a73d8036863a0d1a:npo-ledger-cli-tutorial.md)
+ * [Formal Accounting Mathematics](http://www.osoe-project.org/lesson/osoe-Lecture.ERP.Configuration.Introduction/P-OSOE-Accounting.Mathematician/view)
 
 ## Software Development Patterns for Accounting
 
