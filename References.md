@@ -9,3 +9,4 @@
 ## Software Development Patterns for Accounting
 
  * [Accounting Patterns - Martin Fowler](http://www.martinfowler.com/apsupp/accounting.pdf)
+ * [Accounting Engine API](http://npoacct.sfconservancy.org/UseCases/StorageAPI/)
