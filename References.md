@@ -12,3 +12,7 @@
  * [Accounting Engine API](http://npoacct.sfconservancy.org/UseCases/StorageAPI/)
  * [Introduction to SODA](http://ledgersmbdev.blogspot.com/2011/10/introduction-to-soda.html)
  * [Resource Description Framework] (https://en.wikipedia.org/wiki/Resource_Description_Framework)
+
+## API Considerations
+ * [Hypermedia](http://en.wikipedia.org/wiki/Hypermedia)
+ * [Hypertext Application Language](http://stateless.co/hal_specification.html)
