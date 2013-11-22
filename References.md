@@ -16,3 +16,4 @@
 ## API Considerations
  * [Hypermedia](http://en.wikipedia.org/wiki/Hypermedia)
  * [Hypertext Application Language](http://stateless.co/hal_specification.html)
+ * [H-Factor](http://amundsen.com/hypermedia/hfactor/)
