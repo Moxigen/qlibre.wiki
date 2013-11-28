@@ -12,6 +12,7 @@
  * [Accounting Engine API](http://npoacct.sfconservancy.org/UseCases/StorageAPI/)
  * [Introduction to SODA](http://ledgersmbdev.blogspot.com/2011/10/introduction-to-soda.html)
  * [Resource Description Framework] (https://en.wikipedia.org/wiki/Resource_Description_Framework)
+ * [Running total balances query](http://www.qcode.co.uk/double-entry-bookkeeping-the-data-model/#more-513)
 
 ## API Considerations
  * [Hypermedia](http://en.wikipedia.org/wiki/Hypermedia)
