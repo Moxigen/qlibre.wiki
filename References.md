@@ -20,3 +20,4 @@
  * [H-Factor](http://amundsen.com/hypermedia/hfactor/)
  * [API Blueprint](http://apiary.io/)
  * [Nginx + PostgreSQL REST API](http://rny.io/nginx/postgresql/2013/07/26/simple-api-with-nginx-and-postgresql.html)
+ * [JSON Schema](http://json-schema.org/)
