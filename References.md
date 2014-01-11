@@ -23,5 +23,5 @@
  * [JSON Schema](http://json-schema.org/)
 
 ## Reference Tec
- * [QR Code from WebCam](webqr.com)
+ * [QR Code from WebCam](http://webqr.com)
  * [QR Code WebCam jQuery](http://dwa012.github.io/html5-qrcode/)
