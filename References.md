@@ -24,6 +24,8 @@
 
 ## Reference Tech
 
+### QR Codes
+
 Note: Chrome->Advanced->Privacy->Content->Media to select default camera/mic for HTML5
 
  * [QR Code from WebCam](http://webqr.com)
