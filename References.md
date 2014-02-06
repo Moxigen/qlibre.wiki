@@ -35,3 +35,8 @@ Note: Chrome->Advanced->Privacy->Content->Media to select default camera/mic for
 
 * [NoSQL Data Modeling Techniques](http://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
 * [Modeling Entity Relationships in CouchDB](http://wiki.apache.org/couchdb/EntityRelationship)
+
+### Browser Warez
+* [Web Components](https://www.youtube.com/watch?v=0g0oOOT86NY)
+* [AngularJS](http://angularjs.org/)
+* [Helping you select an MV* Framework - TodoMVC](http://todomvc.com/)
