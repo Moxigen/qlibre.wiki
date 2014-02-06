@@ -30,3 +30,8 @@ Note: Chrome->Advanced->Privacy->Content->Media to select default camera/mic for
 
  * [QR Code from WebCam](http://webqr.com)
  * [QR Code WebCam jQuery](http://dwa012.github.io/html5-qrcode/)
+
+### NoSQL Design Considerations
+
+* [Data Design in Non-Relational Databases - Google Groups Thread](https://groups.google.com/forum/#!topic/nosql-discussion)
+* [Modeling Entity Relationships in CouchDB](http://wiki.apache.org/couchdb/EntityRelationship)
