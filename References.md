@@ -33,5 +33,5 @@ Note: Chrome->Advanced->Privacy->Content->Media to select default camera/mic for
 
 ### NoSQL Design Considerations
 
-* [Data Design in Non-Relational Databases - Google Groups Thread](https://groups.google.com/forum/#!topic/nosql-discussion/u-OqaQcf17k)
+* [NoSQL Data Modeling Techniques](http://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
 * [Modeling Entity Relationships in CouchDB](http://wiki.apache.org/couchdb/EntityRelationship)
