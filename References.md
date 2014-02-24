@@ -31,6 +31,8 @@ Note: Chrome->Advanced->Privacy->Content->Media to select default camera/mic for
 
  * [QR Code from WebCam](http://webqr.com)
  * [QR Code WebCam jQuery](http://dwa012.github.io/html5-qrcode/)
+ * [JS QR code](https://github.com/LazarSoft/jsqrcode)
+ * [Android QR code tut](http://code.tutsplus.com/tutorials/android-sdk-create-a-barcode-reader--mobile-17162)
 
 ### NoSQL Design Considerations
 
