@@ -24,6 +24,7 @@
  * [Nginx + PostgreSQL REST API](http://rny.io/nginx/postgresql/2013/07/26/simple-api-with-nginx-and-postgresql.html)
  * [JSON Schema](http://json-schema.org/)
  * [CommonJS Promise Object](http://wiki.commonjs.org/wiki/Promises)
+ * [Why REST is More Like Religion than Most Technologies](http://mikeschinkel.com/blog/why-rest-is-more-like-religion-than-most-technologies/)
 
 ## Reference Tech
 
