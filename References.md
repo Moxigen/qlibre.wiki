@@ -17,7 +17,7 @@
 ## API Considerations
  * [Hypermedia](http://en.wikipedia.org/wiki/Hypermedia)
  * [Hypertext Application Language](http://stateless.co/hal_specification.html)
- * [Siren](https://github.com/kevinswiber/siren)
+ * [Siren - Like HAL with relationships and HTTP query methods](https://github.com/kevinswiber/siren)
  * [JSON-LD Specification](http://www.w3.org/TR/json-ld/) [JSON-LD Homepage](http://json-ld.org/)
  * [H-Factor](http://amundsen.com/hypermedia/hfactor/)
  * [API Blueprint](http://apiary.io/)
