@@ -27,6 +27,7 @@
  * [Why REST is More Like Religion than Most Technologies](http://mikeschinkel.com/blog/why-rest-is-more-like-religion-than-most-technologies/)
  * [On Choosing a Hypermedia format for your API](http://sookocheff.com/posts/2014-03-11-on-choosing-a-hypermedia-format/)
  * [The Hypermedia Debate](http://www.foxycart.com/blog/the-hypermedia-debate#.VVyQAlVVhBc)
+ * [Example Siren Based API: Wurl Video Streaming Platform ](http://developers.wurl.com/pages/reference/entities/root)
 
 ## Reference Tech
 
