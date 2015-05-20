@@ -25,6 +25,8 @@
  * [JSON Schema](http://json-schema.org/)
  * [CommonJS Promise Object](http://wiki.commonjs.org/wiki/Promises)
  * [Why REST is More Like Religion than Most Technologies](http://mikeschinkel.com/blog/why-rest-is-more-like-religion-than-most-technologies/)
+ * [On Choosing a Hypermedia format for your API](http://sookocheff.com/posts/2014-03-11-on-choosing-a-hypermedia-format/)
+ * [The Hypermedia Debate](http://www.foxycart.com/blog/the-hypermedia-debate#.VVyQAlVVhBc)
 
 ## Reference Tech
 
