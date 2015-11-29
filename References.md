@@ -21,6 +21,7 @@
  * [JSON API](http://jsonapi.org)
  * [JSON-LD Specification](http://www.w3.org/TR/json-ld/)
  * [JSON-LD Homepage](http://json-ld.org/)
+ * [JSON-RPC Homepage](http://json-rpc.org/)
  * [H-Factor](http://amundsen.com/hypermedia/hfactor/)
  * [API Blueprint - Apiary](http://apiary.io/)
  * [Nginx + PostgreSQL REST API](http://rny.io/nginx/postgresql/2013/07/26/simple-api-with-nginx-and-postgresql.html)
