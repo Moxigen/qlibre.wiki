@@ -31,6 +31,7 @@
  * [On Choosing a Hypermedia format for your API](http://sookocheff.com/posts/2014-03-11-on-choosing-a-hypermedia-format/)
  * [The Hypermedia Debate](http://www.foxycart.com/blog/the-hypermedia-debate#.VVyQAlVVhBc)
  * [Example Siren Based API: Wurl Video Streaming Platform ](http://developers.wurl.com/pages/reference/entities/root)
+ * [IANA Media-Types](http://www.iana.org/assignments/media-types/media-types.xhtml)
 
 ## Reference Tech
 
